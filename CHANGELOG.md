@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 · unreleased
+## 1.0.0 · 2026-11-30
 
 First public version: Python package, bilingual web calculator (English and Spanish) and guided
 tour, with the method of the article (manuscript v15).
